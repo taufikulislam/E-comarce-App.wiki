@@ -1,5 +1,9 @@
 USER STORY OF AN E-COMMERCE APP
+
+
 FEATURES OF CUSTOMER PANEL:
+
+
 As a user I want to 
 •	Sign up/ sign in so that I do not need to repeatedly verify my information every time I login to the app.
 •	Get a User Profile so that I have a track about my purchases, I can save my favorite products in the wish list and get notified by the system.
@@ -25,6 +29,8 @@ As a user I want to
 
 
 FEATURES OF ADMIN PANEL:
+
+
            As an admin I want to
 •	Login with login id and password so that different admins can perform their roles individually but at the same time. Not all admins can access every sector. There can be super admin, sub admin, normal admin etc.
 •	Make a Dashboard so that all the admins of the platform can view and control all the activities of the users and vendors.
@@ -35,11 +41,14 @@ FEATURES OF ADMIN PANEL:
 •	Manage referral or invites so that I can have the count of new customers a user brings and provide reward points according to that.
 •	Have an admin and vendor communication system so that I can deal with them directly and monitor monthly statistics of the vendors.
 •	A Promotional section so that vendors who want to promote their products can get featured.
+
 FEATURES OF VENDOR PANEL:
+
+
 •	Registration/login
 •	Active subscription plan
 •	Manage profile/ set up stores
-•	Manage catalogue/ orders
+•	Manage orders
 •	Import product
 •	Automatic adjustment of Inventory on sale
 •	Payment accounting
