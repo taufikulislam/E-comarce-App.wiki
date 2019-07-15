@@ -1,8 +1,11 @@
 Meeting Minutes:
 
 Date:13/07/2019
+
 Location: University Library
+
 Attendees: Milon hossain [MH], Md.Taufikul islam [MT], Mehbuba Zabyn [MZ]
+
 Start Time: [02:05 PM] End Time: [03:25 PM]
 
 Decisions:
