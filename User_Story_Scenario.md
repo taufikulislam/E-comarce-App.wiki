@@ -25,7 +25,7 @@
       8.Customer can communicate with the seller/vendor.
 
 
-2. User Story Name: Manage catalogue.
+2. User Story Name: Manage Catalogue.
 
    As a: Vendor
 
