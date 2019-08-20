@@ -5,3 +5,11 @@
 3.Sequence Diagram - Draw.io
 
 4.Prototype - Proto.io ,Adobe XD
+
+5.Communication - Slack
+
+6.For collaboration and plan - Trello
+
+7. Version control system for tracking changes in source code - Github
+
+8.Software Development - Android Studio
