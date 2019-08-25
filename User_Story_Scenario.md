@@ -74,7 +74,7 @@
 
 4. User Story Name: Search product
 
-      As an customer i want to search product
+      As a customer i want to search product
 
       So that customer can view the product and buy them.
 
