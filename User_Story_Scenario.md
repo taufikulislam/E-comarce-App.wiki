@@ -71,3 +71,19 @@
       3.Vendors can handle product quantity and availability.
 
       4.Vendors can reduce or increase their product price.
+
+4.3. User Story Name: Search product
+
+      As an customer i want to search product
+
+      So that customer can view the product and buy them.
+
+      Acceptance criteria: 
+
+      1.Customer must have to logged in through their customer id.
+   
+      2.Product name should be valid on data base.
+
+      3.Customer can search by name, category, price, rating.
+
+      4.Discounted product will be shown upper. 
