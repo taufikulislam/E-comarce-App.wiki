@@ -72,7 +72,7 @@
 
       4.Vendors can reduce or increase their product price.
 
-4.3. User Story Name: Search product
+4. User Story Name: Search product
 
       As an customer i want to search product
 
