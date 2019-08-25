@@ -54,5 +54,20 @@
 
       8.Vendor can update the product list when it is necessary.
 
-      9.Vendor can recieve annual online sales.
+      9.Vendor can receive annual online sales.
 
+3. User Story Name: Add product
+
+      As an vendor i want to add product
+
+      So that customer can view the product and buy them.
+
+      Acceptance criteria: 
+
+      1.Vendors must be logged in through his account.
+
+      2.Vendors can upload image, product details.
+
+      3.Vendors can handle product quantity and availability.
+
+      4.Vendors can reduce or increase their product price.
